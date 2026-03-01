@@ -1,6 +1,4 @@
-fastapi
-uvicorn
-python-multipart
+streamlit==1.32.0
 transformers
 torch
-pillow
+Pillow
