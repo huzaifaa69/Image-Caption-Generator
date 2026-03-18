@@ -97,6 +97,3 @@ The model is loaded once and cached using `@st.cache_resource` to avoid reloadin
 ---
 
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
